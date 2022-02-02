@@ -1,13 +1,19 @@
 # SignalGarden
 
-SignalGarden is my solo lab journal for algorithm exploration. It mixes brief bot designs, trading heuristics, and experiment notes so I can revisit sparks of insight as I dig through stacks of statistics. Each entry leans personal—just enough prose to capture how one idea might become a tool, along with small snippets that keep the logic reproducible.
+SignalGarden is my late-night lab journal for personal algo experiments. I mix short narratives with small runnable fragments so that ideas I scribble on napkins always have a loose digital trace later on.
 
-## What the project holds
-- **Notes:** Skeletal essays on models, automation scripts, and the odd day trading heuristic.
-- **Sketches:** Tiny, runnable snippets meant as primers for later rewrites.
-- **Logs:** A timeline of my easter-egg tests, wrong turns, and future puzzles.
+## Why SignalGarden Exists
+I do most of this work after my day job, so each session is a mix of quick curiosity and persistence. SignalGarden is meant to capture:
+- the friction of first tries (the embarrassing scribbles),
+- the incremental wins that keep the habit alive, and
+- the epilogues where I explain what really stuck.
 
-## Today’s goals
-1. Capture the notion of SignalGarden as a living lab journal.
-2. Start cataloging the bits I want to polish—bots, heuristics, utilities.
-3. Keep everything narrative-first so it reads like the notes I actually write when hacking after hours.
+## Current seed modules
+- **Notes:** diary-style entries where I write as if I were talking to myself about the problem.
+- **Scripts:** small helpers that prove or reject an intuition without needing a full project structure.
+- **Logs:** mundane bullet lists so I can later ask myself "Was this a real idea, or just a thought?"
+
+## What I am thinking of next
+1. Bridge a note to a script with a single reference page so I can reopen it in a future session.
+2. Track the rhythm of workdays vs weekends to respect the fact this is a side project.
+3. Build a tiny CLI that aggregates notes and scripts by tag so the stories stay cohesive.
