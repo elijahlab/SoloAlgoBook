@@ -1,8 +1,11 @@
-logs/*.tmp
-.DS_Store
 node_modules/
-build/
-next/
+logs/*.tmp
+*.bak
 *.pyc
+.DS_Store
+next/
+build/
 dist/
+*.swp
+__pycache__/
 AGENTS.md
